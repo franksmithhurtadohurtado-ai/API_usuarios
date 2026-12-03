@@ -27,6 +27,34 @@ CRUD_usuarios/
 ├── requirements.txt  # Dependencias del proyecto
 └── .gitignore        # Archivos excluidos del control de versiones
 ```
+## 🗄️ Diagrama de la Base de Datos
+
+```mermaid
+erDiagram
+    USERS {
+        INTEGER id PK "NOT NULL, AUTOINCREMENT"
+        VARCHAR name "NOT NULL"
+        VARCHAR email UK "NOT NULL, INDEX"
+        VARCHAR hashed_password "NOT NULL"
+        BOOLEAN is_active "DEFAULT TRUE"
+    }
+```
++-------------------------------------------------------------------+
+
+|                          TABLA: movies                            |
++------+---------------+--------------+-----------------------------+
+
+| Key  | Campo         | Tipo de Dato | Restricciones               |
++------+---------------+--------------+-----------------------------+
+
+| PK   | id            | INTEGER      | NOT NULL, INDEX, AUTOINCREMENT |
+|      | titulo        | VARCHAR(150) | NOT NULL                    |
+|      | director      | VARCHAR(100) | NOT NULL                    |
+|      | genero        | VARCHAR(50)  | NOT NULL                    |
+|      | duracion      | INTEGER      | NOT NULL                    |
+|      | anio_estreno  | INTEGER      | NOT NULL                    |
+|      | clasificacion | VARCHAR(20)  | NOT NULL                    |
++------+---------------+--------------+-----------------------------+
 
 ---
 
